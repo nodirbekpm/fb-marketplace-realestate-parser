@@ -1,0 +1,10 @@
+# Stop-so'zlar - har qatorda bitta.
+# Agar e'lon Description'ida shu so'zlardan biri bo'lsa, e'lon o'tkazib yuboriladi (bazaga yozilmaydi).
+# Katta-kichik harf farqi yo'q (case-insensitive).
+# # bilan boshlangan qatorlar izoh hisoblanadi.
+scam
+fraud
+auction
+for rent
+rent only
+wholesale

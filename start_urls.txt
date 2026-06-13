@@ -1,0 +1,6 @@
+# Start havolalar - har qatorda bitta URL.
+# # bilan boshlangan qatorlar va bo'sh qatorlar e'tiborga olinmaydi.
+# Yangi shahar qo'shish: facebook.com/marketplace/<shahar>/propertyforsale
+https://www.facebook.com/marketplace/cincinnati/propertyforsale
+https://www.facebook.com/marketplace/columbus/propertyforsale
+https://www.facebook.com/marketplace/cleveland/propertyforsale

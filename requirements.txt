@@ -1,0 +1,14 @@
+# HTTP so'rovlar (asinxron)
+httpx[http2]==0.27.2
+
+# Telegram bot (asinxron, v20+)
+python-telegram-bot==21.6
+
+# Jadval bo'yicha ishga tushirish
+APScheduler==3.10.4
+
+# Excel eksport
+openpyxl==3.1.5
+
+# .env o'qish
+python-dotenv==1.0.1
